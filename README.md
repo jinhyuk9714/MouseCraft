@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="App/Assets.xcassets/AppIcon.appiconset/icon_256x256.png" width="128" alt="MouseCraft Icon"/>
+</p>
+
 # MouseCraft
 
 MouseCraft는 서드파티 마우스를 macOS에서 더 자연스럽게 쓰기 위한 오프라인 메뉴바 유틸리티입니다. 스크롤 보간, 버튼 리맵, 마우스 제스처, 앱별/기기별 프로필을 제공하며 네트워크 기능 없이 로컬에서 동작합니다.
